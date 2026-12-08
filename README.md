@@ -9,6 +9,8 @@ A full directory of all available icons can be found here:
 
 https://heroicons.com/
 
+The icons are generated from [heroicons v2.2.0](https://github.com/tailwindlabs/heroicons/releases/tag/v2.2.0).
+
 ## Installation
 
 **react-native-heroicons requires react-native-svg v9 or higher**
@@ -68,7 +70,8 @@ export default App;
 ## Customization
 
 Icons can be adjusted with the `size` prop.
-Defaults are `16` for `micro`, `20` for `mini` and `24` for `solid`/`outline`: 24):
+
+Defaults are `16` for `micro`, `20` for `mini` and `24` for `solid`/`outline`):
 
 ```tsx
 import { SparklesIcon as SparklesIconOutline } from "react-native-heroicons/outline";
