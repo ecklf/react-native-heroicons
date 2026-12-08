@@ -9,6 +9,8 @@ A full directory of all available icons can be found here:
 
 https://heroicons.com/
 
+The icons are generated from [heroicons v2.2.0](https://github.com/tailwindlabs/heroicons/releases/tag/v2.2.0).
+
 ## Installation
 
 **react-native-heroicons requires react-native-svg v9 or higher**

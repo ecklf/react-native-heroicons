@@ -10,7 +10,7 @@
   ],
   "sideEffects": false,
   "scripts": {
-    "fetch": "rimraf heroicons/ && git clone https://github.com/tailwindlabs/heroicons/",
+    "fetch": "rimraf heroicons/ && git clone --depth 1 --branch v2.2.0 https://github.com/tailwindlabs/heroicons/",
     "gen": "npm run fetch && ts-node --project bin/tsconfig.json --files bin/build.ts",
     "gen:no": "ts-node --project bin/tsconfig.json --files bin/build.ts",
     "cleanup": "./cleanup.sh",
